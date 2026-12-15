@@ -403,6 +403,16 @@ then
 	sudo pacman -S cherrytree --noconfirm
 fi
 
+
+yn "Desktop Games"
+read DGAMES
+if [ $DGAMES == "y" ]
+then
+	sudo pacman -S gnome-mahjongg aisleriot gnome-chess kde-games --noconfirm
+	yay -S ltris2 --noconfirm
+fi
+
+
 yn "Remmina"
 read REMMINA
 if [ $REMMINA == "y" ]
